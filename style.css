@@ -66,6 +66,7 @@ justify-content: center;
     display:inline-flex;
     align-items: center;
     justify-content: center;
+    color:black;
   
 }
 h3{
@@ -148,6 +149,7 @@ gap:50px;
   'wght' 400,
   'GRAD' 0,
   'opsz' 20;
+    color:black;
 }
 
 @media(max-width:600px)
@@ -161,23 +163,14 @@ gap:50px;
         flex-direction: row;
         align-items: center;
         height: auto;
-        min-width:80px;
     }
     .btn{
-        justify-content:flex-end;
-        flex-wrap: nowrap;
-        gap:6px
+        justify-content: center;
+        flex-wrap: wrap;
+        gap:8px
     }
     .info
     {
-       min-height: auto;
-       margin-bottom: 6px;
-       margin-top: 6px;
-    }
-    .circulara
-    
-    {
-        width:30px;
-        height:30px;
+        margin-bottom: 8px;
     }
 }
