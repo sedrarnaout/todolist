@@ -35,8 +35,10 @@ justify-content: center;
 .principle
 {
    
-    margin-top: 50px;
-    width:50%;
+   margin-bottom: 40px;
+     margin-top: 40px;
+    width:92%;
+    max-width: 650px;
      box-shadow: 0px 4px 10px rgba(0,0,0,0.10);
 }
 .circular
@@ -77,7 +79,8 @@ h3{
 }
 .info
 {
-min-width:190px;
+flex:1;
+min-width:0;
 margin-bottom: 20px;
     margin-top: 9px;
     padding-top: 5px;
@@ -90,12 +93,9 @@ min-height: 70px;
 .btn
 {
    
-   justify-content: space-between;
-   margin-left: 90px;
-   margin-right: 5px;
-   width: 100%;
-   display:flex;
-   padding-top: 22px;
+display:flex;
+align-items: center;
+gap:10px;
    
 }
 .task{
@@ -106,14 +106,16 @@ min-height: 70px;
     padding-left: 15px;
     transition: box-shadow 0.2s;
     width: 100%;
-    height: 90px;
+    min-height: 90px;
     border-bottom: 1px solid black;
     gap: 10px;
     margin-bottom: 1px;
+    justify-content: space-between;
+    align-items: center;
 }
-.done
+.done.task
 {
-    background-color:#d4edda ;
+    background:#d4edda ;
 }
 .checkbtn
 {
@@ -147,3 +149,20 @@ min-height: 70px;
   'opsz' 20;
 }
 
+@media(max-width:600px)
+{
+    .principle
+    {
+        width:94%;
+        margin-top:21px;
+    }
+    .task{
+        flex-direction: column;
+        align-items: stretch;
+        height: auto;
+    }
+    .btn{
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
