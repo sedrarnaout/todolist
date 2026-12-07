@@ -161,14 +161,23 @@ gap:50px;
         flex-direction: row;
         align-items: center;
         height: auto;
+        min-width:80px;
     }
     .btn{
-        justify-content: center;
-        flex-wrap: wrap;
-        gap:8px
+        justify-content:flex-end;
+        flex-wrap: nowrap;
+        gap:6px
     }
     .info
     {
-        margin-bottom: 8px;
+       min-height: auto;
+       margin-bottom: 6px;
+       margin-top: 6px;
+    }
+    .circulara
+    
+    {
+        width:30px;
+        height:30px;
     }
 }
